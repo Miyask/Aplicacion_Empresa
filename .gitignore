@@ -1,0 +1,32 @@
+# Node dependency folder
+node_modules/
+
+# Local configuration files
+.env
+.env.local
+.env.*.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Backup files and test outputs
+*.bak
+*test_output*
+output_test.docx
+temp_script.js
+test_load.js
+test_out.docx
+test_output.docx
+test_output.zip
+test_output_unzipped/
+extract.ps1
+strings.txt
+doc_text.txt
+doc_xml.txt
+
+# Gemini and Agent settings (if any)
+.gemini/
+antigravity/
+test-groq.js
+
